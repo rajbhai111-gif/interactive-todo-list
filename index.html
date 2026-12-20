@@ -1,1 +1,40 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My To-Do List</title>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>My To-Do List</h1>
+
+        <form id="taskForm">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task"
+            >
+            <button type="submit">Add Task</button>
+        </form>
+
+        <p id="count">0 tasks left</p>
+
+        <div class="filters">
+            <button type="button" data-filter="all">All</button>
+            <button type="button" data-filter="active">Active</button>
+            <button type="button" data-filter="done">Done</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <button type="button" id="clearBtn">
+            Clear Completed
+        </button>
+
+    </div>
+
+</body>
+</html>
+
