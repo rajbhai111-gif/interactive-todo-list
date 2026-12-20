@@ -1,1 +1,88 @@
 
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    padding: 20px;
+}
+
+.container {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h1 {
+    color: #17365d;
+}
+
+#taskForm {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    padding: 11px;
+    margin: 4px;
+    border: none;
+    border-radius: 7px;
+    background: #1769aa;
+    color: white;
+    cursor: pointer;
+}
+
+.filters {
+    margin: 15px 0;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 12px;
+    margin: 10px 0;
+    background: #eef2f7;
+    border-radius: 8px;
+}
+
+.task-text {
+    flex: 1;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+#clearBtn {
+    background: #d94343;
+}
+
+#count {
+    font-weight: bold;
+    color: #17365d;
+}
+
+@media (max-width: 400px) {
+    #taskForm {
+        flex-direction: column;
+    }
+}
